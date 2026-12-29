@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 120" width="180" height="120">
+  <rect width="180" height="120" rx="16" fill="#FEF9C3"/>
+  <!-- Capsule 1 -->
+  <g transform="translate(38,60) rotate(-30)">
+    <rect x="-28" y="-12" width="28" height="24" rx="12" fill="#F4B400"/>
+    <rect x="0" y="-12" width="28" height="24" rx="12" fill="#0D2B45"/>
+    <rect x="-2" y="-12" width="4" height="24" fill="#FFFFFF" opacity="0.5"/>
+  </g>
+  <!-- Tablet blister -->
+  <rect x="88" y="22" width="68" height="76" rx="10" fill="#FFFFFF" stroke="#0D2B45" stroke-width="3"/>
+  <circle cx="108" cy="44" r="9" fill="#F4B400"/>
+  <circle cx="136" cy="44" r="9" fill="#0EA5E9"/>
+  <circle cx="108" cy="74" r="9" fill="#0EA5E9"/>
+  <circle cx="136" cy="74" r="9" fill="#F4B400"/>
+</svg>
